@@ -2,7 +2,7 @@
 SDK Python pour : PetStore API
 Version API      : 1.0.0
 Généré par       : Keyce OpenAPI Generator
-Date             : 2026-04-25 15:40
+Date             : 2026-04-27 14:17
 
 Usage :
     from petstore_api_client import *
